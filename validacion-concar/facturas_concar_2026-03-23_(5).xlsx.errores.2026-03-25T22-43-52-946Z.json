@@ -1,0 +1,33 @@
+{
+  "totalErrores": 3,
+  "tiposError": [
+    "Mensaje general (2)",
+    "Columna Número de comprobante, Número se encuentra registrado para : (1)"
+  ],
+  "filasConError": [
+    4
+  ],
+  "errores": [
+    {
+      "codigo": "GENERAL",
+      "fila": null,
+      "descripcion": "Total de Comprobantes con Inconsistencias............... 3",
+      "tipo": "Mensaje general",
+      "lineaOriginal": "Total de Comprobantes con Inconsistencias............... 3"
+    },
+    {
+      "codigo": "GENERAL",
+      "fila": null,
+      "descripcion": "Detalle de Inconsistencias:",
+      "tipo": "Mensaje general",
+      "lineaOriginal": "Detalle de Inconsistencias:"
+    },
+    {
+      "codigo": "CTMOVI35",
+      "fila": 4,
+      "descripcion": "Error en la columna Número de comprobante, Número se encuentra registrado para :",
+      "tipo": "Columna Número de comprobante, Número se encuentra registrado para :",
+      "lineaOriginal": "CTMOVI35 04: Error en la columna Número de comprobante, Número se encuentra registrado para :"
+    }
+  ]
+}

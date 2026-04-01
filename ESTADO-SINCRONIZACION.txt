@@ -1,0 +1,30 @@
+═══════════════════════════════════════════════════════
+ESTADO DE LA SINCRONIZACION PERMANENTE
+═══════════════════════════════════════════════════════
+
+✅ SINCRONIZACION ACTIVA Y FUNCIONANDO
+
+La sincronización permanente está ejecutándose ahora mismo y
+funcionará todo el tiempo, incluso cuando el bot no esté ejecutándose.
+
+CONFIGURACION:
+- Carpeta Local: C:\Extraccion_excel
+- Carpeta Cloud: gs://stage_cifra_agente-contabl/Extraccion_excel
+- Intervalo de verificación: Cada 10 segundos
+- Estado: ACTIVA
+
+FUNCIONAMIENTO:
+✓ Verifica cada 10 segundos si hay archivos nuevos en Google Cloud
+✓ Descarga automáticamente cualquier archivo nuevo
+✓ Funciona en segundo plano permanentemente
+✓ Se ejecuta automáticamente al iniciar Windows
+
+SCRIPTS DISPONIBLES:
+- iniciar-sincronizacion-fondo.bat: Inicia la sincronización
+- detener-sincronizacion.bat: Detiene la sincronización
+- verificar-sincronizacion.bat: Verifica el estado
+- EJECUTAR-COMO-ADMIN-SINCRONIZACION.bat: Configura auto-inicio
+
+═══════════════════════════════════════════════════════
+Última actualización: $(Get-Date)
+═══════════════════════════════════════════════════════

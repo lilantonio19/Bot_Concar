@@ -1,0 +1,94 @@
+RESUMEN DE LA FUNCIONALIDAD DEL BOT
+===================================
+
+1. Propósito general
+--------------------
+El bot automatiza, en aproximadamente 30 segundos, el flujo de trabajo en CONCAR para:
+- Tomar archivos Excel ya sincronizados en la carpeta local `C:\Extraccion_excel`.
+- Validarlos y procesarlos.
+- Confirmar la operación haciendo clic en el botón "Validación" (con la letra V subrayada).
+
+
+2. Flujo completo paso a paso
+-----------------------------
+1) Inicio de la aplicación
+   - Ejecuta CONCAR (u otra aplicación objetivo) desde `index.js`.
+   - Espera el tiempo mínimo necesario.
+   - Localiza y activa la ventana principal usando APIs de Windows (SetForegroundWindow, ShowWindow, etc.).
+
+2) Navegación dentro de la aplicación
+   - Envía teclas y combinaciones (TAB, ENTER, flechas, atajos) para:
+     - Llegar al módulo correcto.
+     - Abrir la pantalla donde se seleccionan los archivos a procesar.
+   - Usa funciones como `activarVentana` y `_runPowerShell` para controlar el foco de la ventana y enviar teclas de forma robusta.
+
+3) Selección de archivos desde C:\Extraccion_excel
+   - Lista el contenido de la carpeta local de extracción.
+   - Selecciona archivos recientes que cumplan ciertas condiciones mediante `_seleccionarArchivosRecientes`.
+   - Aplica validaciones con `_validarArchivosSeleccionados`, incluyendo:
+     - El archivo existe.
+     - Tamaño mayor que 0.
+     - El archivo se puede leer.
+     - Otras validaciones recomendadas (extensión, antigüedad, etc.).
+
+4) Procesamiento / subida de archivos
+   - Usa `_subirArchivos(archivosValidos)` para procesar cada archivo válido.
+   - Controla cuántos archivos se procesan correctamente y cuántos fallan.
+   - Registra en los logs el estado de cada archivo (procesado, omitido, error, etc.).
+
+5) Clic profesional en el botón "Validación"
+   - Tras procesar los archivos:
+     - Espera el tiempo necesario para que aparezca el diálogo de validación.
+     - Verifica y reactiva la ventana adecuada con `_verificarVentanaRapido` y `activarVentana`.
+   - La función `_hacerClicEnBotonValidacion(tituloVentana)`:
+     - Ejecuta un único script PowerShell que:
+       - Localiza la ventana correcta (principal o diálogo activo) usando funciones de user32.dll.
+       - Envía el atajo de teclado ALT+V (porque la V está subrayada en el botón).
+       - Realiza un clic por coordenadas en la zona típica del botón (parte inferior derecha del diálogo),
+         probando varias posiciones con pausas adecuadas.
+       - Verifica cambios en la ventana, el título y el foco para confirmar el éxito.
+     - Devuelve true/false y escribe logs detallados indicando:
+       - Si se encontró un diálogo específico.
+       - Qué método funcionó (ALT+V o clic por coordenadas).
+       - Las coordenadas donde se realizó el clic.
+
+
+3. Aspectos de diseño importantes
+---------------------------------
+- Tecnología principal:
+  - Node.js.
+  - Módulo child_process para ejecutar PowerShell.
+  - Uso de APIs Win32 (user32.dll) para manejar ventanas y ratón.
+  - Uso intensivo de async/await para tener un flujo secuencial claro.
+
+- Manejo de errores y logs:
+  - Bloques try/catch en los puntos críticos.
+  - Mensajes de log detallados para entender cada paso del bot.
+  - Se evitaron console.log innecesarios en las partes que el usuario indicó.
+
+- Sincronización con Google Cloud:
+  - La sincronización permanente entre Google Cloud Storage y `C:\Extraccion_excel`
+    está desacoplada del bot.
+  - Se maneja con scripts externos (`sincronizacion-tiempo-real.js` y varios .bat).
+  - El bot asume que los archivos ya están presentes en `C:\Extraccion_excel` cuando se ejecuta.
+
+- Rendimiento y tiempos:
+  - Las esperas (`_wait`) se ajustaron para que el flujo completo tarde alrededor de 30 segundos.
+  - Se aumentaron solo los tiempos estrictamente necesarios en:
+    - Aparición del diálogo de Validación.
+    - Activación de ventana antes de enviar teclas o clics.
+  - Se mantiene el equilibrio entre rapidez y estabilidad del bot.
+
+
+4. Resumen final
+----------------
+El bot:
+- Abre la aplicación CONCAR.
+- Navega automáticamente hasta el módulo correcto.
+- Toma los archivos ya sincronizados en `C:\Extraccion_excel`.
+- Los valida y procesa.
+- Y finalmente confirma todo haciendo clic, de forma profesional y robusta,
+  en el botón "Validación" que muestra la V subrayada, sin perder ninguna
+  de las funciones principales ni comprometer el tiempo total de ejecución.
+
+

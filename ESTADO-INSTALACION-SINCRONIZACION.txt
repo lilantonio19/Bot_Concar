@@ -1,0 +1,63 @@
+========================================
+ESTADO DE INSTALACION - SINCRONIZACION PERMANENTE
+========================================
+
+Fecha de instalacion: $(Get-Date)
+Estado: INSTALADA Y ACTIVA
+
+========================================
+TAREA PROGRAMADA
+========================================
+
+Nombre: SincronizacionGoogleCloud
+Estado: Listo
+Trigger: Al iniciar sesion (ONLOGON)
+Ejecutable: wscript.exe iniciar-sincronizacion-permanente-fondo.vbs
+
+La tarea se ejecutara automaticamente cada vez que:
+- Inicies sesion en Windows
+- Reinicies el equipo
+
+========================================
+SINCRONIZACION ACTUAL
+========================================
+
+La sincronizacion esta ejecutandose en segundo plano y:
+- Verifica cambios cada 5 segundos
+- Descarga archivos nuevos de Google Cloud
+- Elimina archivos locales cuando se borran en Google Cloud
+- Se reinicia automaticamente si hay errores
+
+Carpeta local: C:\Extraccion_excel
+Carpeta cloud: gs://stage_cifra_agente-contabl/Extraccion_excel
+
+========================================
+ARCHIVOS DE LOG
+========================================
+
+Log de sincronizacion: sincronizacion-permanente.log
+
+Para ver el log en tiempo real:
+powershell Get-Content C:\BOTCONCAR\sincronizacion-permanente.log -Wait -Tail 50
+
+========================================
+COMANDOS UTILES
+========================================
+
+Ver estado de la tarea:
+schtasks /Query /TN SincronizacionGoogleCloud /FO LIST
+
+Ejecutar sincronizacion manualmente:
+iniciar-sincronizacion-permanente-fondo.vbs
+
+Desinstalar auto-inicio:
+desinstalar-sincronizacion-auto-inicio.bat
+
+========================================
+NOTAS IMPORTANTES
+========================================
+
+- La sincronizacion es PERMANENTE y se ejecuta continuamente
+- No necesitas ejecutar nada manualmente
+- Los archivos se sincronizan automaticamente
+- Si borras archivos en Google Cloud, se eliminaran automaticamente de C:\Extraccion_excel

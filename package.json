@@ -1,0 +1,33 @@
+{
+  "name": "bot-concar",
+  "version": "1.0.0",
+  "description": "Bot de automatización para CONCAR: inicio de sesión, selección de compañía y año, e importación masiva de archivos Excel desde carpeta designada.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "bot": "node index.js"
+  },
+  "keywords": [
+    "concar",
+    "contabilidad",
+    "automatización",
+    "bot",
+    "excel",
+    "importación",
+    "windows"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "node-windows": "^1.0.0-beta.8",
+    "robotjs": "^0.6.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^24.10.1"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "totalErrores": 3,
+  "tiposError": [
+    "Mensaje general (2)",
+    "Columna Código de Anexo, el (los) código(s) ingresado(s) no existe(n) en la tabla de Anexos para el tipo de anexo 'X' de la cuenta 'xxxxxxxx' (1)"
+  ],
+  "filasConError": [
+    42
+  ],
+  "errores": [
+    {
+      "codigo": "GENERAL",
+      "fila": null,
+      "descripcion": "Total de Comprobantes con Inconsistencias............... 1",
+      "tipo": "Mensaje general",
+      "lineaOriginal": "Total de Comprobantes con Inconsistencias............... 1"
+    },
+    {
+      "codigo": "GENERAL",
+      "fila": null,
+      "descripcion": "Detalle de Inconsistencias:",
+      "tipo": "Mensaje general",
+      "lineaOriginal": "Detalle de Inconsistencias:"
+    },
+    {
+      "codigo": "CTMOVI35",
+      "fila": 42,
+      "descripcion": "Error en la columna Código de Anexo, el (los) código(s) ingresado(s) no existe(n) en la tabla de Anexos para el tipo de anexo 'X' de la cuenta 'xxxxxxxx'.",
+      "tipo": "Columna Código de Anexo, el (los) código(s) ingresado(s) no existe(n) en la tabla de Anexos para el tipo de anexo 'X' de la cuenta 'xxxxxxxx'",
+      "lineaOriginal": "CTMOVI35 42: Error en la columna Código de Anexo, el (los) código(s) ingresado(s) no existe(n) en la tabla de Anexos para el tipo de anexo 'X' de la cuenta 'xxxxxxxx'."
+    }
+  ]
+}

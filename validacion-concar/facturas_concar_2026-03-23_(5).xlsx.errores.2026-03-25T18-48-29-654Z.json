@@ -1,0 +1,42 @@
+{
+  "totalErrores": 4,
+  "tiposError": [
+    "Mensaje general (2)",
+    "Columna Número de comprobante, Número se encuentra registrado para : (1)",
+    "Columna Tipo Conversion, el sistema solo permite ingresa el valor 'C','M','V' ó 'F' (1)"
+  ],
+  "filasConError": [
+    4,
+    100
+  ],
+  "errores": [
+    {
+      "codigo": "GENERAL",
+      "fila": null,
+      "descripcion": "Total de Comprobantes con Inconsistencias............... 3",
+      "tipo": "Mensaje general",
+      "lineaOriginal": "Total de Comprobantes con Inconsistencias............... 3"
+    },
+    {
+      "codigo": "GENERAL",
+      "fila": null,
+      "descripcion": "Detalle de Inconsistencias:",
+      "tipo": "Mensaje general",
+      "lineaOriginal": "Detalle de Inconsistencias:"
+    },
+    {
+      "codigo": "CTMOVI35",
+      "fila": 4,
+      "descripcion": "Error en la columna Número de comprobante, Número se encuentra registrado para :",
+      "tipo": "Columna Número de comprobante, Número se encuentra registrado para :",
+      "lineaOriginal": "CTMOVI35 04: Error en la columna Número de comprobante, Número se encuentra registrado para :"
+    },
+    {
+      "codigo": "CTMOVI35",
+      "fila": 100,
+      "descripcion": "Error en la columna Tipo Conversion, el sistema solo permite ingresa el valor 'C','M','V' ó 'F'.",
+      "tipo": "Columna Tipo Conversion, el sistema solo permite ingresa el valor 'C','M','V' ó 'F'",
+      "lineaOriginal": "CTMOVI35 100: Error en la columna Tipo Conversion, el sistema solo permite ingresa el valor 'C','M','V' ó 'F'."
+    }
+  ]
+}

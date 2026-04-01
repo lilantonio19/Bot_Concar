@@ -1,0 +1,24 @@
+{
+  "fecha": "2026-03-23T19:31:23.310Z",
+  "runId": "1774294182840-p8zhf2",
+  "estadoEjecucion": "ok",
+  "errorMensaje": null,
+  "archivosObjetivo": [
+    "facturas_concar_2026-03-23 (6).xlsx",
+    "facturas_concar_2026-03-23 (5).xlsx"
+  ],
+  "resultados": [
+    {
+      "archivo": "facturas_concar_2026-03-23 (6).xlsx",
+      "estado": "error",
+      "detalle": "No se pudo escribir la ruta en el campo Nombre del Archivo",
+      "resumenValidacion": "No fue posible colocar la ruta del archivo en el diálogo de CONCAR; el archivo debe revisarse manualmente."
+    },
+    {
+      "archivo": "facturas_concar_2026-03-23 (5).xlsx",
+      "estado": "error",
+      "detalle": "Validacion con errores/inconsistencias",
+      "resumenValidacion": "La validación de CONCAR reportó advertencias o errores. Resumen del mensaje mostrado por el sistema: ? bot.js - BOTCONCAR - Cursor Minimize Maximize ? bot.js - BOTCONCAR - Cursor Selection Terminal Left title actions Toggle Primary Side Bar (Ctrl+B) Navigation actions Go Back (Alt+LeftArrow) Go Forward (Alt+RightArrow) BOTCONCAR Title actions Toggle Panel (Ctrl+J) Toggle Agents Change Layout Open Editors Section OPEN EDITORS Explorer Section: BOTCONCAR Explorer Section: BOTCONCAR Files Explorer analisis-errores-2026-03-20T17-49-02-984Z.json C:\\BOTCONCAR\\analisis-errores-2026-03-20T17-49-02-984Z.json analisis-errores-2026-03-20T17-49-23-487Z.json C:\\BOTCONCAR\\analisis-errores-2026-03-20T17-49-"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+========================================
+INSTRUCCIONES PARA CONFIGURAR AUTO-INICIO
+Sincronizacion Automatica Extraccion Excel
+========================================
+
+PASO 1: Abrir PowerShell como Administrador
+--------------------------------------------
+1. Presiona Windows + X
+2. Selecciona "Windows PowerShell (Administrador)" o "Terminal (Administrador)"
+3. Confirma el UAC si aparece
+
+PASO 2: Navegar a la carpeta del proyecto
+------------------------------------------
+cd C:\BOTCONCAR
+
+PASO 3: Ejecutar el script de configuracion
+--------------------------------------------
+.\configurar-auto-inicio.ps1
+
+PASO 4: Verificar que se creo correctamente
+--------------------------------------------
+Get-ScheduledTask -TaskName "Sincronizacion Extraccion Excel"
+
+PASO 5: Iniciar la sincronizacion ahora (opcional)
+---------------------------------------------------
+Start-ScheduledTask -TaskName "Sincronizacion Extraccion Excel"
+
+========================================
+RESULTADO ESPERADO
+========================================
+
+Una vez configurado correctamente:
+
+- La sincronizacion se iniciara AUTOMATICAMENTE cada vez que inicies Windows
+- Funcionara en SEGUNDO PLANO sin necesidad de ejecutar nada
+- Sincronizara cada 10 SEGUNDOS
+- Cuando subas un archivo a Google Cloud Storage, aparecera automaticamente en C:\Extraccion_excel
+
+========================================
+COMANDOS UTILES
+========================================
+
+Ver estado de la tarea:
+Get-ScheduledTask -TaskName "Sincronizacion Extraccion Excel"
+
+Iniciar manualmente:
+Start-ScheduledTask -TaskName "Sincronizacion Extraccion Excel"
+
+Detener:
+Stop-ScheduledTask -TaskName "Sincronizacion Extraccion Excel"
+
+Eliminar la tarea (si quieres desactivar):
+Unregister-ScheduledTask -TaskName "Sincronizacion Extraccion Excel" -Confirm:$false
+
+========================================
+

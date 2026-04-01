@@ -1,0 +1,42 @@
+{
+  "totalErrores": 4,
+  "tiposError": [
+    "Mensaje general (2)",
+    "Columna Tipo de Conversión para el dato 'M', NO existe Tipo de Cambio para la Fecha de Comprobante, registre el tipo de cambio para la fecha 'dd/mmm/aaaa' (1)",
+    "Columna Tipo Conversion, el sistema solo permite ingresa el valor 'C','M','V' ó 'F' (1)"
+  ],
+  "filasConError": [
+    96,
+    100
+  ],
+  "errores": [
+    {
+      "codigo": "GENERAL",
+      "fila": null,
+      "descripcion": "Total de Comprobantes con Inconsistencias............... 3",
+      "tipo": "Mensaje general",
+      "lineaOriginal": "Total de Comprobantes con Inconsistencias............... 3"
+    },
+    {
+      "codigo": "GENERAL",
+      "fila": null,
+      "descripcion": "Detalle de Inconsistencias:",
+      "tipo": "Mensaje general",
+      "lineaOriginal": "Detalle de Inconsistencias:"
+    },
+    {
+      "codigo": "CTMOVI35",
+      "fila": 96,
+      "descripcion": "Error en la columna Tipo de Conversión para el dato 'M', NO existe Tipo de Cambio para la Fecha de Comprobante, registre el tipo de cambio para la fecha 'dd/mmm/aaaa'.",
+      "tipo": "Columna Tipo de Conversión para el dato 'M', NO existe Tipo de Cambio para la Fecha de Comprobante, registre el tipo de cambio para la fecha 'dd/mmm/aaaa'",
+      "lineaOriginal": "CTMOVI35 96: Error en la columna Tipo de Conversión para el dato 'M', NO existe Tipo de Cambio para la Fecha de Comprobante, registre el tipo de cambio para la fecha 'dd/mmm/aaaa'."
+    },
+    {
+      "codigo": "CTMOVI35",
+      "fila": 100,
+      "descripcion": "Error en la columna Tipo Conversion, el sistema solo permite ingresa el valor 'C','M','V' ó 'F'.",
+      "tipo": "Columna Tipo Conversion, el sistema solo permite ingresa el valor 'C','M','V' ó 'F'",
+      "lineaOriginal": "CTMOVI35 100: Error en la columna Tipo Conversion, el sistema solo permite ingresa el valor 'C','M','V' ó 'F'."
+    }
+  ]
+}

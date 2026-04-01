@@ -1,0 +1,35 @@
+VALIDACION OK - CONCAR
+Archivo: facturas_concar_2026-03-23 (6).xlsx
+Fecha: 2026-03-25T18:25:55.500Z
+
+INKA MOSS S.A.C.-2025 CONTABILIDAD CONCAR 2025.07 25/03/2026(Wifi) ||||||||||
+INKA MOSS S.A.C.-2025 CONTABILIDAD CONCAR 2025.07 25/03/2026(Wifi) ||||||||||
+Carga de Comprobante desde Excel - CTMOVI49
+I
+Explorar
+c:
+Nombre del Archivo
+C:\Extraccion_excel_Validadas\facturas_concar_2026-03-23 (6).xlsx
+Continuar
+Respetar numeración de comprobantes
+Importar
+Validación
+Exportar Formato
+Salir
+Resultado
+Carga de Comprobante desde Excel
+Fecha:25/03/2026 13:24:41
+ 
+Resultado de Validación: 
+----------------------- 
+ 
+Total de Comprobantes Válidos .......................... 3
+Total de Comprobantes con Inconsistencias............... 0
+ 
+Comprobantes Ok.
+&I
+&Continuar
+&Importar
+&Validación
+&Exportar Formato
+&Salir

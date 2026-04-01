@@ -1,0 +1,42 @@
+# Dependencias
+node_modules/
+package-lock.json
+yarn.lock
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Screenshots y videos
+screenshots/
+videos/
+
+# Logs y salidas del bot
+*.log
+.sincronizacion.lock
+.bot-concar-lote.lock
+.bot-concar-index.lock
+sincronizacion-permanente.log
+watchdog-sincronizacion.log
+npm-debug.log*
+
+# Análisis y resultados generados en ejecución
+analisis-errores-*.json
+resultado-validacion-ok-*.json
+resultado-validacion-ok-*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Variables de entorno
+.env
+.env.local
+
